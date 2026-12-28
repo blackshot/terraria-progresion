@@ -93,9 +93,11 @@ const ST=[...S,{n:14,t:'Pociones y buffs por clase',b:P,x:[]}];
 const GO=['Equípate y vence a tus primeros jefes.','Reúne el equipo de los jefes tempranos y termina con el jefe de la Corrupción o el Carmesí.','Se abren Meteorite, Hellstone y el primer nivel del Old One\'s Army.','Explora el Dungeon y prepara la entrada a Hardmode.','Consigue minerales de Hardmode, alas y tu primer jefe mecánico.','Con las almas mecánicas llegan los sets Hallowed y Chlorophyte.','Dungeon de Hardmode, Eclipse, Pumpkin Moon y Frost Moon.','Martian Madness y los tres jefes opcionales más fuertes.','Vence al Cultist, limpia los pilares y fabrica armas de fragmentos.','Fabrica las Forces combinando encantamientos y enfrenta a los Champions.','Usa la armadura Cosmic y todas las Forces que puedas.','La energía de Abominationn permite crear las Souls grandes.','Ya venciste a todo: fabrica el equipo definitivo.','Úsalas en cualquier etapa.'];
 // cielo arriba, cielo abajo, lejos, medio, cerca
 const SK=[['#5aa9f2','#bfe6ff','#8fc4a0','#4f9a55','#2f6b35'],['#f0a657','#ffe3a6','#d9a867','#b97f43','#7d5229'],['#6a4a9c','#c58fc0','#6b4a86','#4b3168','#2d1d45'],['#3a4d86','#8794c4','#4c5a8f','#37426f','#202849'],['#d86aa8','#ffd0e6','#c08ad0','#7d6ac4','#4a4a9a'],['#355f9e','#a3cdf0','#6f86b0','#4d6190','#2f3d68'],['#1f7a5a','#9fe0a0','#3f9464','#23694a','#12402f'],['#c4581f','#ffc97a','#b5622e','#80401f','#4f2413'],['#1f3f8f','#66d0d8','#3b5fa8','#2a4384','#182858'],['#2a7a8f','#c4f0e0','#3f8d97','#296571','#16414c'],['#5a2f9a','#e09af0','#6b46a8','#4a2d80','#2c1955'],['#a3341f','#ffb05a','#8f3320','#642015','#3d110c'],['#1f8fa8','#d8fff0','#3aa0a8','#257580','#134a55'],['#4a8f7a','#d0f0d8','#5f9f85','#417a63','#28523f']];
-let db={own:{},boss:{},build:{me:[],ra:[],ma:[],su:[]},cls:'al',bc:'me',st:0};
-try{const s=JSON.parse(localStorage.getItem('terraria-prog')||'null');if(s)db={...db,...s,build:{...db.build,...s.build}}}catch(e){}
-const save=()=>{try{localStorage.setItem('terraria-prog',JSON.stringify(db))}catch(e){}};
+let db={own:{},boss:{},build:{me:[],ra:[],ma:[],su:[]},cls:'al',bc:'me',st:0,f:{},com:false};
+const FI=['fv','ff','fs','fe','fo'];
+const load=()=>{try{const s=JSON.parse(localStorage.getItem('terraria-prog')||'null');if(s)db={...db,...s,build:{...db.build,...s.build}}}catch(e){}
+ for(const c in db.build)db.build[c]=db.build[c].filter(k=>I[k]);if(!(db.st in ST))db.st=0;for(const i of FI)if(i in db.f)$(i).checked=db.f[i]};
+const save=()=>{try{localStorage.setItem('terraria-prog',JSON.stringify(db))}catch(e){toast('Tu navegador bloqueó el guardado. El avance se perderá al cerrar.')}};
 const WH={};ST.forEach((s,i)=>s.b.forEach(b=>b.r.forEach(r=>r.i.forEach(([k])=>{(WH[k]??=[]).some(w=>w.i==i&&w.c==b.c)||WH[k].push({i,c:b.c,l:r.l})}))));
 const X={};for(const k in I)if(!I[k].pc&&!I[k].b)X[I[k].src]??=k;
 const HO={v:'https://terraria.wiki.gg/wiki/',f:'https://fargosmods.wiki.gg/wiki/',m:'https://fargosmods.wiki.gg/wiki/',s:'https://spiritmod.wiki.gg/wiki/'},SN={v:'Vanilla',f:"Fargo's Souls",m:"Fargo's Mutant",s:'Spirit Reforged'};
@@ -134,7 +136,7 @@ function scene(){const s=ST[db.st],k=SK[db.st];
  $('scene').innerHTML=`<svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMax slice" aria-hidden="true" shape-rendering="crispEdges"><defs><linearGradient id="sk" x2="0" y2="1"><stop stop-color="${k[0]}"/><stop offset="1" stop-color="${k[1]}"/></linearGradient></defs><path fill="url(#sk)" d="M0 0H200V100H0Z"/><path fill="#fff" opacity=".85" d="M160 18h12v4h4v12h-4v4h-12v-4h-4v-12h4z"/>${hill(db.st+1,60,7,k[2])}${hill(db.st*2+4,72,6,k[3])}${hill(db.st*3+2,88,4,k[4])}</svg>
  <div><h2>${esc(s.t)}</h2><p>${esc(GO[db.st])}</p></div>
  <div class="boss">${s.x.map(b=>`<button data-boss="${esc(b)}" aria-pressed="${!!db.boss[b]}" title="Marcar como derrotado">${im(I[b].src,72)}<span>${db.boss[b]?'✓ ':''}${esc(I[b].n.replace(', Champion of Cosmos',''))}</span></button>`).join('')}</div>`}
-let com=false,wide=false;
+let wide=false;
 function list(){const nz=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),q=nz($('q').value.trim());let h='';
  $('scene').hidden=!!q;
  if(q){const inC=k=>wide||db.cls=='al'||WH[k].some(w=>w.c==db.cls||w.c=='al');const r0=Object.keys(I).filter(k=>WH[k]&&ok(k)&&[I[k].n,I[k].e||'',...I[k].t,...(I[k].pc||[]).flatMap(p=>[p.n,p.e||'']),...WH[k].map(w=>w.l),...refs(k).flatMap(x=>(A[x]?.r||[]).flatMap(c=>c.i.map(y=>y[2]||A[y[0]].n))),...refs(k).flatMap(x=>(A[x]?.r||[]).flatMap(c=>c.i.map(y=>A[y[0]].e||'')))].map(nz).join(' ').includes(q)).sort((a,b)=>nz(I[b].n+(I[b].e||'')).includes(q)-nz(I[a].n+(I[a].e||'')).includes(q)||WH[a][0].i-WH[b][0].i),r=r0.filter(inC),ot=r0.length-r.length;
@@ -142,7 +144,7 @@ function list(){const nz=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u
  else for(const c of db.cls=='al'?['al','me','ra','ma','su']:[db.cls,'al']){
   const b=ST[db.st].b.find(b=>b.c==c);if(!b)continue;
   const r=b.r.map(r=>[r.l,r.i.filter(([k])=>ok(k))]).filter(r=>r[1].length);if(!r.length)continue;
-  const cm=c=='al'&&db.cls!='al';if(cm){h+=`<details id="com"${com?' open':''}><summary>Comunes a todas las clases (${r.reduce((n,x)=>n+x[1].length,0)})</summary>${r.map(([l,i])=>`<h4>${esc(l=='EM'?'Exclusivos de Eternity Mode':l)}</h4><div class="g">${i.map(chip).join('')}</div>`).join('')}</details>`;continue}
+  const cm=c=='al'&&db.cls!='al';if(cm){h+=`<details id="com"${db.com?' open':''}><summary>Comunes a todas las clases (${r.reduce((n,x)=>n+x[1].length,0)})</summary>${r.map(([l,i])=>`<h4>${esc(l=='EM'?'Exclusivos de Eternity Mode':l)}</h4><div class="g">${i.map(chip).join('')}</div>`).join('')}</details>`;continue}
   h+=`<section class="c"><h3>${CI[c]?im(I[CI[c]].src,30):''}${c=='al'?'Para todas las clases':C[c]}</h3>${r.map(([l,i])=>`<h4>${esc(l=='EM'?'Exclusivos de Eternity Mode':l)}</h4><div class="g">${i.map(chip).join('')}</div>`).join('')}</section>`}
  $('out').innerHTML=h||'<p class="no">No queda nada que mostrar con estos filtros.</p>'}
 function build(){const b=db.build[db.bc];
@@ -179,6 +181,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(e.ta
   navigator.clipboard?navigator.clipboard.writeText(s).then(()=>toast('Build copiada'),f):f()}
  else if(t.id=='reset'){if(!sure){sure=1;t.textContent='Pulsa otra vez para borrar todo';setTimeout(()=>{sure=0;t.textContent='Borrar avance y builds'},4000)}else{sure=0;t.textContent='Borrar avance y builds';db.own={};db.boss={};db.build={me:[],ra:[],ma:[],su:[]};save();all();toast('Avance borrado')}}
 });
-$('q').addEventListener('input',()=>{wide=false;list()});document.addEventListener('toggle',e=>{if(e.target.id=='com')com=e.target.open},true);$('bar').addEventListener('change',list);
-if(!(db.st in ST))db.st=0;all();
+$('q').addEventListener('input',()=>{wide=false;list()});document.addEventListener('toggle',e=>{if(e.target.id=='com'&&db.com!=e.target.open){db.com=e.target.open;save()}},true);$('bar').addEventListener('change',()=>{for(const i of FI)db.f[i]=$(i).checked;save();list()});
+// otra pestaña guardó cambios
+addEventListener('storage',e=>{if(e.key=='terraria-prog'&&e.newValue){load();all();if($('dlg').open)show(open,1)}});
+load();all();
 }</script></body></html>
