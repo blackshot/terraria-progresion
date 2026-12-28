@@ -71,7 +71,8 @@ h4{margin:16px 0 8px;font-size:16px;color:var(--soft)}
 .nd .t{border:2px solid var(--line);background:var(--panel);color:var(--gold);border-radius:6px;width:30px;height:30px;flex:none;font-size:18px;line-height:1;padding:0}
 .dt summary{font-size:16px}
 #tip .how{border-top:2px solid var(--line);margin-top:9px;padding-top:8px;font-size:14px;line-height:1.3;color:var(--soft);display:flex;flex-wrap:wrap;gap:4px 11px;align-items:center}.how span{display:inline-flex;align-items:center;gap:4px;color:#fff}
-#tip{position:fixed;z-index:15;width:330px;max-width:calc(100vw - 16px);background:var(--panel);border:3px solid var(--t,var(--gold));border-radius:13px;padding:12px 14px;pointer-events:none;box-shadow:0 10px 26px #000a}#tip header{all:unset;display:flex;gap:11px;align-items:center}#tip .s{width:60px;height:60px;background:var(--t)}#tip b.n{font-size:18px;line-height:1.15;display:block}#tip .e{color:var(--soft);font-size:14px}#tip p{margin:9px 0 0;font-size:15.5px;line-height:1.4}#tip .tag{margin-top:7px}#tip .m2{color:var(--soft);font-size:14px}
+#tip{position:fixed;z-index:15;width:330px;max-width:calc(100vw - 16px);background:var(--panel);border:3px solid var(--t,var(--gold));border-radius:13px;padding:12px 14px;pointer-events:none;box-shadow:0 10px 26px #000a}#tip header{all:unset;display:flex;gap:11px;align-items:center}#tip .s{width:60px;height:60px;background:var(--t)}#tip b.n{font-size:18px;line-height:1.15;display:block}#tip .e{color:var(--soft);font-size:14px}#tip p{margin:9px 0 0;font-size:15.5px;line-height:1.4}#tip .tag{margin-top:7px}#tip .wh{border-top:2px solid var(--line);margin-top:9px;padding-top:2px}#tip .w{font-size:14.5px;line-height:1.35;margin-top:5px}#tip .w b{color:var(--gold)}
+#tip .m2{color:var(--soft);font-size:14px}
 .ing button{border:0;background:none;padding:0;display:inline-flex;align-items:center;gap:3px;color:#fff;border-radius:6px}.ing button:hover{background:var(--slot)}
 .how .m{width:26px;height:26px;display:grid;place-items:center}
 .ing{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:6px;margin:8px 0}.ing button{gap:9px;text-align:left;padding:3px;line-height:1.2}.ing .s{width:44px;height:44px}.ing small{color:var(--soft);display:block}
@@ -146,11 +147,12 @@ const secs=()=>Object.keys(SEC).filter(t=>t!='Munición'||db.bc=='ra'||eq(t).len
 const ghost=t=>I[SEC[t][1]||CI[db.bc]].src;
 const mini=([r,q,g])=>`<span><span class="m">${im(r,24)}</span>${q>1?q+' × ':''}${esc(g||A[r].n)}</span>`;
 const more=l=>l.length>8?`<i>y ${l.length-8} más</i>`:'';
-const how=k=>{const o=I[k];if(o.b)return'';
- if(o.pc){const m=mats([k]);return m.length?m.slice(0,8).map(mini).join('')+more(m):(A[o.pc[0].src].s||[]).slice(0,1).map(([t,l])=>esc(t+': '+l[0])).join('')}
- const a=A[o.src];if(a.r)return a.r[0].i.slice(0,8).map(mini).join('')+more(a.r[0].i);
- if(a.s)return a.s.slice(0,1).map(([t,l])=>esc(t+': '+l.slice(0,2).join(', '))).join('');
- return''};
+const how=k=>{const l=I[k].pc?mats([k]):A[I[k].src].r?.[0].i||[];return l.slice(0,8).map(mini).join('')+more(l)};
+// estación de trabajo y procedencia (en los sets, de todas las piezas)
+const where=k=>{const rs=refs(k).map(r=>A[r]).filter(Boolean),cr=rs.filter(a=>a.r),sts=[...new Set(cr.flatMap(a=>a.r.map(c=>c.s.length?c.s.join(' + '):'A mano, sin estación')))],m={};
+ for(const a of rs)for(const [t,l] of a.s||[])for(const x of l)(m[t]??=new Set).add(x);
+ const row=(t,l)=>`<p class="w"><b>${esc(t)}:</b> ${esc(l.slice(0,3).join('; '))}${l.length>3?`; <i>y ${l.length-3} más</i>`:''}</p>`;
+ return(sts.length?row('Se fabrica en',sts):'')+Object.entries(m).map(([t,l])=>row(t,[...l])).join('')};
 // un casco basta cuando el set ofrece varios
 const need=k=>{const o=I[k];if(!o?.pc)return refs(k);const p=o.pc.map(x=>x.src);return p.length>3?[p[0],...p.slice(-2)]:p};
 function mats(ks){const m={};for(const k of ks)for(const r of need(k)){const c=A[r]?.r?.[0];if(c)for(const [i,q,g] of c.i){const id=g||i;m[id]?m[id][1]+=q:m[id]=[i,q,g]}}return Object.values(m).sort((a,b)=>b[1]-a[1])}
@@ -172,13 +174,13 @@ const tip=$('tip');let tipK=null;
 const untip=()=>{tip.hidden=true;tipK=null};
 function showTip(el,k,note){const o=I[k],w=[...new Set((WH[k]||[]).map(x=>x.i))].filter(i=>i<13),h=how(k);tipK=el;tip.className=SEC[kind(k)][0];
  const st=w.length?(w.length>2?SH[w[0]]+' a '+SH[w[w.length-1]]:w.map(i=>SH[i]).join(' y ')):'';
- tip.innerHTML=`<header><span class="s">${im(o.src,48)}</span><div><b class="n">${esc(o.n)}</b>${o.e&&o.e!=o.n?`<span class="e">${esc(o.e)}</span>`:''}</div></header><span class="tag">${M[o.mod]}</span>${o.em?'<span class="tag em">Solo en Eternity Mode</span>':''}${o.d?`<span class="tag">Daño base ${o.d}</span>`:''}${o.f?`<span class="tag">Defensa ${o.f}</span>`:''}${note&&!SH.includes(note)?`<span class="tag">${esc(note)}</span>`:''}${o.w?`<p>${esc(o.w)}</p>`:''}${h?`<div class="how">${h}</div>`:''}${st?`<p class="m2">Etapa: ${st}</p>`:''}`;
+ tip.innerHTML=`<header><span class="s">${im(o.src,48)}</span><div><b class="n">${esc(o.n)}</b>${o.e&&o.e!=o.n?`<span class="e">${esc(o.e)}</span>`:''}</div></header><span class="tag">${M[o.mod]}</span>${o.em?'<span class="tag em">Solo en Eternity Mode</span>':''}${o.d?`<span class="tag">Daño base ${o.d}</span>`:''}${o.f?`<span class="tag">Defensa ${o.f}</span>`:''}${note&&!SH.includes(note)?`<span class="tag">${esc(note)}</span>`:''}${o.w?`<p>${esc(o.w)}</p>`:''}${h?`<div class="how">${h}</div>`:''}<div class="wh">${where(k)}</div>${st?`<p class="m2">Etapa: ${st}</p>`:''}`;
  tip.hidden=false;const a=el.getBoundingClientRect(),W=tip.offsetWidth,H=tip.offsetHeight,vw=document.documentElement.clientWidth,g=10;
  let x=(el.dataset.slot&&innerWidth>940?$('board').getBoundingClientRect().right:a.right)+g,y=a.top;if(x+W>vw-8)x=a.left-g-W;if(x<8){x=Math.max(8,Math.min(a.left,vw-W-8));y=a.bottom+g;if(y+H>innerHeight-8)y=a.top-g-H}
  tip.style.left=x+'px';tip.style.top=Math.max(8,Math.min(y,innerHeight-H-8))+'px'}
 const over=(e,f)=>{const c=e.target.closest?.('#out .it,#build [data-slot]');if(!c){untip();return}if(c==tipK||f&&!e.target.matches(':focus-visible'))return;
  let k=c.dataset.k;if(!k){const [t,i]=c.dataset.slot.split('|');k=eq(t)[i]}k?showTip(c,k,c.dataset.n):untip()};
-if(matchMedia('(hover:hover)').matches){document.addEventListener('mouseover',e=>over(e));document.addEventListener('focusin',e=>over(e,1));document.documentElement.addEventListener('mouseleave',untip);addEventListener('scroll',untip,true);addEventListener('keydown',e=>{if(e.key=='Escape')untip()})}
+if(matchMedia('(hover:hover)').matches){for(const n of['mouseover','mousemove'])document.addEventListener(n,e=>over(e));document.addEventListener('focusin',e=>over(e,1));document.documentElement.addEventListener('mouseleave',untip);addEventListener('scroll',untip,true);addEventListener('keydown',e=>{if(e.key=='Escape')untip()})}
 const cur=()=>{const i=S.findIndex(s=>s.x.some(k=>!alt(k)));return i<0?S.length-1:i};
 const PAIR={'v:Eater of Worlds':'v:Brain of Cthulhu','v:Brain of Cthulhu':'v:Eater of Worlds'};
 function alt(k){return db.boss[k]||db.boss[PAIR[k]]}
