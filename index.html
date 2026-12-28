@@ -74,6 +74,7 @@ h4{margin:16px 0 8px;font-size:16px;color:var(--soft)}
 #tip{position:fixed;z-index:15;width:330px;max-width:calc(100vw - 16px);background:var(--panel);border:3px solid var(--t,var(--gold));border-radius:13px;padding:12px 14px;pointer-events:none;box-shadow:0 10px 26px #000a}#tip header{all:unset;display:flex;gap:11px;align-items:center}#tip .s{width:60px;height:60px;background:var(--t)}#tip b.n{font-size:18px;line-height:1.15;display:block}#tip .e{color:var(--soft);font-size:14px}#tip p{margin:9px 0 0;font-size:15.5px;line-height:1.4}#tip .tag{margin-top:7px}#tip .wh{border-top:2px solid var(--line);margin-top:9px;padding-top:2px}#tip .w{font-size:14.5px;line-height:1.35;margin-top:5px}.w b{color:var(--gold)}
 .sta{display:inline-flex;align-items:center;gap:5px;vertical-align:middle}.sta img{flex:none;max-width:none}.cs .sta{gap:8px}.nd small .sta{margin:1px 0}.fb{display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center}
 .d header>div{min-width:0}.d h3{overflow-wrap:anywhere}@media(max-width:560px){.d header .s{width:72px;height:72px}.d header{gap:12px}}
+.tb{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:10px;background:var(--line);padding:6px 8px 6px 12px;min-height:56px}.tb .x{margin-left:auto;flex:none}.tb .btn{display:flex;align-items:center;gap:10px;min-width:0;font-weight:700}.pv{display:flex;align-items:center;gap:6px;min-width:0;font-weight:400}.pv img{flex:none}.pv span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cs{background:var(--panel);border:2px solid var(--slot);border-radius:11px;padding:11px 14px 12px;margin:14px 0 4px}.cs h4{margin:0;font-size:18px;color:#fff}.cs .w{margin:6px 0 0;line-height:1.45}
 #tip .m2{color:var(--soft);font-size:14px}
 .ing button{border:0;background:none;padding:0;display:inline-flex;align-items:center;gap:3px;color:#fff;border-radius:6px}.ing button:hover{background:var(--slot)}
@@ -237,9 +238,10 @@ function equip(k){const b=db.build[db.bc],i=b.indexOf(k),t=i<0&&dual(k)&&db.sec=
  save();build();mark();if(tipK&&!tipK.isConnected)untip();toast(m)}
 function prog(){const a=Object.keys(I).filter(k=>WH[k]),o=a.filter(k=>db.own[k]).length,bs=S.flatMap(s=>s.x),d=bs.filter(alt).length,m=(n,x,y)=>`<div>${n}: ${x} de ${y}</div><div class="meter"><i style="width:${x/y*100}%"></i></div>`;$('prog').innerHTML=m('Jefes derrotados',d,bs.length)+m('Ítems obtenidos',o,a.length)}
 const all=()=>{tabs();nav();scene();list();build();prog()};
-let open=null,hist=[];
-function show(k,back){if(!$('dlg').open)hist=[];else if(!back&&open!=k)hist.push(open);const o=get(k),G0=!!I[k];open=k;untip();const inb=db.build[db.bc].includes(k);
- $('dlg').innerHTML=`<div class="d"><header><span class="s">${im(o.src,80)}</span><div><h3>${esc(o.n)}</h3>${o.e&&o.e!=o.n?`<div>${esc(o.e)}</div>`:''}<span class="tag">${o.mn||M[o.mod]}</span>${o.em?'<span class="tag em">Solo en Eternity Mode</span>':''}${o.d?`<span class="tag">Daño base ${o.d}</span>`:''}${o.f?`<span class="tag">Defensa ${o.f}</span>`:''}${hist.length?'<div><button class="btn" id="back" style="margin-top:8px">← Volver</button></div>':''}</div><button class="x" data-close aria-label="Cerrar">×</button></header>
+// recorrido de fichas vistas, con la altura en que quedó cada una; se conserva al cerrar el modal
+let open=null,hist=[],dy=0;$('dlg').addEventListener('scroll',()=>{if($('dlg').open)dy=$('dlg').scrollTop});
+function show(k,back){const y=back?.y??(open==k&&$('dlg').open?dy:0),pv=()=>hist[hist.length-1];if(!back&&open&&open!=k){hist.push({k:open,y:dy});if(hist.length>50)hist.shift()}const o=get(k),G0=!!I[k];open=k;untip();const inb=db.build[db.bc].includes(k);
+ $('dlg').innerHTML=`<div class="tb">${hist.length?`<button class="btn" id="back">← Atrás<span class="pv">${im(get(pv().k).src,24)}<span>${esc(get(pv().k).n)}</span></span></button>`:''}<button class="x" data-close aria-label="Cerrar">×</button></div><div class="d"><header><span class="s">${im(o.src,80)}</span><div><h3>${esc(o.n)}</h3>${o.e&&o.e!=o.n?`<div>${esc(o.e)}</div>`:''}<span class="tag">${o.mn||M[o.mod]}</span>${o.em?'<span class="tag em">Solo en Eternity Mode</span>':''}${o.d?`<span class="tag">Daño base ${o.d}</span>`:''}${o.f?`<span class="tag">Defensa ${o.f}</span>`:''}</div></header>
  ${o.w?`<p class="what">${esc(o.w)}</p>`:''}${o.t.length&&o.w!=o.t.map(x=>x.replace(/\.$/,'')).join('. ')+'.'?`<details class="dt"><summary>Texto completo del juego${o.mod!='v'?' (en inglés)':''}</summary><div class="tt">${o.t.map(t=>`<p>${esc(t)}</p>`).join('')}</div></details>`:''}
  ${o.b?'':`<section class="cs"><h4>Cómo se consigue</h4>${where(k,99)||'<p class="w">Se recolecta en el mundo. Revisa la wiki para saber dónde.</p>'}</section>`}
  ${o.b?'':o.pc?(o.pc.some(p=>A[p.src]?.r)?tree(o.pc.map(p=>p.src),'Árbol de fabricación',need(k)):''):obt(o.src)}
@@ -247,7 +249,7 @@ function show(k,back){if(!$('dlg').open)hist=[];else if(!back&&open!=k)hist.push
  ${o.b||o.pc?'':used(o.src)}
  ${G0?`<h4>Aparece en</h4><div class="row" style="margin:0">${[...new Set((WH[k]||[]).map(w=>w.i))].filter(i=>i<13).map(i=>`<button class="btn" data-st="${i}">${SH[i]}</button>`).join('')||`<span class="no">${WH[k]?'Sirve en cualquier etapa':'Componente de una Force'}</span>`}</div>`:''}
  <div class="row">${G0&&!o.b?`<button class="btn${inb?' on':''}" data-add="${esc(k)}">${inb?'Quitar de mi build de '+C[db.bc]:'Poner en mi build de '+C[db.bc]}</button><button class="btn${db.own[k]?' on':''}" data-own="${esc(k)}">${db.own[k]?'Lo tengo ✓':'Lo tengo'}</button>`:''}<a class="btn" href="${esc(o.u)}" target="_blank" rel="noopener">${o.m?'Buscar en la wiki':'Ver en la wiki'}</a></div></div>`;
- if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+ if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=dy=y}
 let tt;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2200)};
 const go=i=>{db.st=i;van=false;$('q').value='';if($('dlg').open)$('dlg').close();save();nav();scene();list();scrollTo({top:0})};
 let sure=0;
@@ -262,7 +264,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button'),inB=!!e
  else if(d.own){db.own[d.own]=!db.own[d.own];save();if($('fo').checked)list();else build(),document.querySelectorAll('.it').forEach(n=>{if(n.dataset.k==d.own){n.classList.toggle('own',db.own[d.own]);n.querySelector('.ck').setAttribute('aria-pressed',db.own[d.own])}});prog();if($('dlg').open&&open==d.own)show(open,1)}
  else if(d.open)show(d.open)
  else if(d.add){equip(d.add);show(d.add,1)}
- else if(t.id=='back')show(hist.pop(),1);
+ else if(t.id=='back'){const p=hist.pop();show(p.k,p)}
  else if(d.tg){const [r0,up,q]=JSON.parse(d.tg),li=t.closest('li'),u=li.querySelector(':scope>ul');if(u)u.remove();else li.insertAdjacentHTML('beforeend',branch(r0,up,q,0));t.textContent=u?'+':'−';t.setAttribute('aria-expanded',!u)}
  else if(t.id=='wide'){wide=true;list()}
  else if('close' in d)$('dlg').close();
