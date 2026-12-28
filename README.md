@@ -5,7 +5,7 @@ Guía interactiva en español para Terraria con Fargo's Souls y Spirit Reforged,
 **[Abrir la guía](https://blackshot.github.io/terraria-progresion/)**
 
 - Ítems de Melee, Ranged, Magic y Summoner en cada etapa.
-- Ingredientes, estación de fabricación, drops y tiendas.
+- Descripción de cada ítem, árbol de fabricación con el total de materiales, drops y tiendas.
 - Tu build con la lista de materiales que faltan. El avance se guarda en tu navegador.
 
 `index.html` es autocontenido y también funciona sin internet. `guia.md` es la versión en texto, sin ingredientes.
