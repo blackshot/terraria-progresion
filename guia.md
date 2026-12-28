@@ -39,8 +39,8 @@ Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorio
 ## Orden de jefes recomendado
 
 1. [Trojan Squirrel](https://fargosmods.wiki.gg/wiki/Trojan_Squirrel) (F) → [King Slime](https://terraria.wiki.gg/wiki/King_Slime) → [Eye of Cthulhu](https://terraria.wiki.gg/wiki/Eye_of_Cthulhu)
-2. [Tyrantlion](https://fargosmods.wiki.gg/wiki/Tyrantlion) (F, minijefe) → [Scarabeus](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Scarabeus) (S) → [Cursed Coffin](https://fargosmods.wiki.gg/wiki/Cursed_Coffin) (F)
-3. [Eater of Worlds](https://terraria.wiki.gg/wiki/Eater_of_Worlds) / [Brain of Cthulhu](https://terraria.wiki.gg/wiki/Brain_of_Cthulhu) → Dragon Snatcher (F, minijefe)
+2. [Escarghost](https://fargosmods.wiki.gg/wiki/Escarghost) (F, minijefe) → [Tyrantlion](https://fargosmods.wiki.gg/wiki/Tyrantlion) (F, minijefe) → [Scarabeus](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Scarabeus) (S) → [Cursed Coffin](https://fargosmods.wiki.gg/wiki/Cursed_Coffin) (F)
+3. [Eater of Worlds](https://terraria.wiki.gg/wiki/Eater_of_Worlds) / [Brain of Cthulhu](https://terraria.wiki.gg/wiki/Brain_of_Cthulhu) → [Dragon Snatcher](https://fargosmods.wiki.gg/wiki/Dragon_Snatcher) (F, minijefe)
 4. [Queen Bee](https://terraria.wiki.gg/wiki/Queen_Bee) → [Deerclops](https://terraria.wiki.gg/wiki/Deerclops) → [Skeletron](https://terraria.wiki.gg/wiki/Skeletron) → [Deviantt](https://fargosmods.wiki.gg/wiki/Deviantt) (F)
 5. [Wall of Flesh](https://terraria.wiki.gg/wiki/Wall_of_Flesh) → **Hardmode**
 6. [Queen Slime](https://terraria.wiki.gg/wiki/Queen_Slime) → [Banished Baron](https://fargosmods.wiki.gg/wiki/Banished_Baron) (F)
@@ -48,7 +48,7 @@ Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorio
 8. [Plantera](https://terraria.wiki.gg/wiki/Plantera) → [Golem](https://terraria.wiki.gg/wiki/Golem)
 9. [Betsy](https://terraria.wiki.gg/wiki/Betsy) · [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) · [Empress of Light](https://terraria.wiki.gg/wiki/Empress_of_Light)
 10. [Lunatic Cultist](https://terraria.wiki.gg/wiki/Lunatic_Cultist) → Pilares → [Moon Lord](https://terraria.wiki.gg/wiki/Moon_Lord)
-11. [Champions](https://fargosmods.wiki.gg/wiki/Champions) (F) → [Eridanus, Champion of Cosmos](https://fargosmods.wiki.gg/wiki/Eridanus,_Champion_of_Cosmos) (F) → [Abominationn](https://fargosmods.wiki.gg/wiki/Abominationn) (F) → [Mutant](https://fargosmods.wiki.gg/wiki/Mutant) (F)
+11. Los 8 Champions (F): [Champion of Timber](https://fargosmods.wiki.gg/wiki/Champion_of_Timber) · [Champion of Terra](https://fargosmods.wiki.gg/wiki/Champion_of_Terra) · [Champion of Earth](https://fargosmods.wiki.gg/wiki/Champion_of_Earth) · [Champion of Nature](https://fargosmods.wiki.gg/wiki/Champion_of_Nature) · [Champion of Life](https://fargosmods.wiki.gg/wiki/Champion_of_Life) · [Champion of Death](https://fargosmods.wiki.gg/wiki/Champion_of_Death) · [Champion of Spirit](https://fargosmods.wiki.gg/wiki/Champion_of_Spirit) · [Champion of Will](https://fargosmods.wiki.gg/wiki/Champion_of_Will) → [Eridanus, Champion of Cosmos](https://fargosmods.wiki.gg/wiki/Eridanus,_Champion_of_Cosmos) (F) → [Abominationn](https://fargosmods.wiki.gg/wiki/Abominationn) (F) → [Mutant](https://fargosmods.wiki.gg/wiki/Mutant) (F)
 
 ---
 
@@ -89,7 +89,7 @@ Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorio
 
 ## 2. Tras los primeros jefes: antes del jefe del mal
 
-**Objetivo:** [Scarabeus](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Scarabeus), [Cursed Coffin](https://fargosmods.wiki.gg/wiki/Cursed_Coffin) y luego [Eater of Worlds](https://terraria.wiki.gg/wiki/Eater_of_Worlds) / [Brain of Cthulhu](https://terraria.wiki.gg/wiki/Brain_of_Cthulhu).
+**Objetivo:** [Scarabeus](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Scarabeus), [Cursed Coffin](https://fargosmods.wiki.gg/wiki/Cursed_Coffin) y luego [Eater of Worlds](https://terraria.wiki.gg/wiki/Eater_of_Worlds) / [Brain of Cthulhu](https://terraria.wiki.gg/wiki/Brain_of_Cthulhu). [Escarghost](https://fargosmods.wiki.gg/wiki/Escarghost) y [Tyrantlion](https://fargosmods.wiki.gg/wiki/Tyrantlion) son minijefes de esta etapa.
 
 **Para todas las clases**
 - Movilidad: [Shield of Cthulhu](https://terraria.wiki.gg/wiki/Shield_of_Cthulhu), [Spectre Boots](https://terraria.wiki.gg/wiki/Spectre_Boots), [White Horseshoe Balloon](https://terraria.wiki.gg/wiki/White_Horseshoe_Balloon), [Purple Horseshoe Balloon](https://fargosmods.wiki.gg/wiki/Special:Search?search=Purple+Horseshoe+Balloon)† (F), [Jungle Enchantment](https://fargosmods.wiki.gg/wiki/Jungle_Enchantment) (F)
@@ -121,7 +121,7 @@ Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorio
 
 ## 3. Post jefe del mal: antes de Skeletron
 
-**Objetivo:** [Queen Bee](https://terraria.wiki.gg/wiki/Queen_Bee), [Deerclops](https://terraria.wiki.gg/wiki/Deerclops), [Skeletron](https://terraria.wiki.gg/wiki/Skeletron). Se abren Meteorite, Hellstone y la OOA tier 1.
+**Objetivo:** [Dragon Snatcher](https://fargosmods.wiki.gg/wiki/Dragon_Snatcher) (minijefe), [Queen Bee](https://terraria.wiki.gg/wiki/Queen_Bee), [Deerclops](https://terraria.wiki.gg/wiki/Deerclops), [Skeletron](https://terraria.wiki.gg/wiki/Skeletron). Se abren Meteorite, Hellstone y la OOA tier 1.
 
 **Para todas las clases**
 - Movilidad: [Lightning Boots](https://terraria.wiki.gg/wiki/Lightning_Boots), [Bundle of Horseshoe Balloons](https://terraria.wiki.gg/wiki/Bundle_of_Horseshoe_Balloons), [Meteor Enchantment](https://fargosmods.wiki.gg/wiki/Meteor_Enchantment) (F), [Bee Enchantment](https://fargosmods.wiki.gg/wiki/Bee_Enchantment) (F), [Ancient Cobalt Enchantment](https://fargosmods.wiki.gg/wiki/Ancient_Cobalt_Enchantment) (F)
@@ -354,7 +354,7 @@ Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorio
 
 ## 10. Post Moon Lord: Champions y Eridanus
 
-**Objetivo:** fabricar las **Forces**, vencer a los [Champions](https://fargosmods.wiki.gg/wiki/Champions) y a [Eridanus, Champion of Cosmos](https://fargosmods.wiki.gg/wiki/Eridanus,_Champion_of_Cosmos).
+**Objetivo:** fabricar las **Forces**, vencer a los 8 Champions y a [Eridanus, Champion of Cosmos](https://fargosmods.wiki.gg/wiki/Eridanus,_Champion_of_Cosmos).
 
 **Para todas las clases**
 - Movilidad: [Flight Mastery Soul](https://fargosmods.wiki.gg/wiki/Flight_Mastery_Soul) (F), [Supersonic Soul](https://fargosmods.wiki.gg/wiki/Supersonic_Soul) (F), [Celestial Starboard](https://terraria.wiki.gg/wiki/Celestial_Starboard)
