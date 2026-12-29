@@ -2,8 +2,8 @@
 
 Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorios posibles por clase, con enlace a la wiki.
 
-- **Origen de la lista:** el mensaje no traía el listado adjunto, así que usé tu `enabled.json` de tModLoader (42 mods, 28-12-2026).
-- **Mods que agregan equipo de combate:** **Fargo's Souls** 2.0.0.15 y **Spirit Reforged** 0.2.3.4. Los demás son de comodidad, interfaz, música o servidor.
+- **Origen de la lista:** el mensaje no traía el listado adjunto, así que usé tu `enabled.json` de tModLoader (43 mods, 28-12-2026).
+- **Mods que agregan equipo de combate:** **Fargo's Souls** 2.0.0.15, **Spirit Reforged** 0.2.3.4 y **Spirit Classic** 1.5.0.50. Los demás son de comodidad, interfaz, música o servidor.
 - **Marcas:** `(F)` = Fargo's Souls · `(S)` = Spirit Reforged · sin marca = vanilla.
 - **Eternity Mode (EM):** los accesorios marcados `EM` solo caen con ese modo activado.
 - Los nombres van en inglés para que puedas buscarlos en Recipe Browser y Magic Storage.
@@ -25,6 +25,7 @@ Guía para tu lista de mods activa. Para cada etapa: armadura, armas y accesorio
 - [12. Post Abominationn: Mutant](#12-post-abominationn-mutant)
 - [13. Post Mutant: el final](#13-post-mutant-el-final)
 - [Pociones y buffs por clase](#pociones-y-buffs-por-clase)
+- [Spirit Classic por etapa](#spirit-classic-por-etapa)
 
 ## Lo que cambia con tus mods
 
@@ -539,9 +540,161 @@ El resto del equipo vanilla de cada clase, además de lo recomendado arriba.
 - **Melee, Pociones y buffs:** [Flask of Poison](https://terraria.wiki.gg/wiki/Flask_of_Poison), [Flask of Fire](https://terraria.wiki.gg/wiki/Flask_of_Fire), [Flask of Gold](https://terraria.wiki.gg/wiki/Flask_of_Gold), [Flask of Nanites](https://terraria.wiki.gg/wiki/Flask_of_Nanites), [Flask of Party](https://terraria.wiki.gg/wiki/Flask_of_Party), [Sake](https://terraria.wiki.gg/wiki/Sake)
 - **Magic, Pociones y buffs:** [Lesser Mana Potion](https://terraria.wiki.gg/wiki/Lesser_Mana_Potion), [Mana Potion](https://terraria.wiki.gg/wiki/Mana_Potion), [Greater Mana Potion](https://terraria.wiki.gg/wiki/Greater_Mana_Potion), [Super Mana Potion](https://terraria.wiki.gg/wiki/Super_Mana_Potion)
 
+## Spirit Classic por etapa
+
+Todo lo de Spirit Classic 1.5.0.50 que sirve para una build. Con ambos Spirit activos, Spirit Reforged reemplaza parte de Spirit Classic: esas versiones llevan `(S)`, y aquí se suman las que faltaban arriba. La etapa se calculó con recetas y drops.
+
+### 1. Early game: antes del primer jefe
+
+- **Jefes y minijefes:** [Haunted Tome](https://spiritmod.wiki.gg/wiki/Haunted_Tome), [Occultist](https://spiritmod.wiki.gg/wiki/Occultist)
+- **Todas, movilidad:** [Explorer's Treads](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Explorer's_Treads) (S), [Flying Fish Fin](https://spiritmod.wiki.gg/wiki/Flying_Fish_Fin), [Leather Striders](https://spiritmod.wiki.gg/wiki/Leather_Striders), [Merfolk's Treasure](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Merfolk's_Treasure) (S)
+- **Todas, armadura:** [Floran armor](https://spiritmod.wiki.gg/wiki/Floran_armor), [Stoneplate](https://spiritmod.wiki.gg/wiki/Stoneplate), [Frigid armor](https://spiritmod.wiki.gg/wiki/Frigid_armor), [Bismite armor](https://spiritmod.wiki.gg/wiki/Bismite_armor), [Wayfarer's armor](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Wayfarer's_armor) (S), [Driftwood armor](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Driftwood_armor) (S), [Elderbark armor](https://spiritmod.wiki.gg/wiki/Elderbark_armor), [Botanist armor](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Botanist_armor) (S)
+- **Todas, combate:** [Ace of Clubs](https://spiritmod.wiki.gg/wiki/Ace_of_Clubs), [Ace of Diamonds](https://spiritmod.wiki.gg/wiki/Ace_of_Diamonds), [Ace of Hearts](https://spiritmod.wiki.gg/wiki/Ace_of_Hearts), [Ace of Spades](https://spiritmod.wiki.gg/wiki/Ace_of_Spades), [Rabbit's Foot](https://spiritmod.wiki.gg/wiki/Rabbit's_Foot), [Sea Snail Venom](https://spiritmod.wiki.gg/wiki/Sea_Snail_Venom)
+- **Todas, defensa:** [Brew of Immunity](https://spiritmod.wiki.gg/wiki/Brew_of_Immunity), [Dartboard](https://spiritmod.wiki.gg/wiki/Dartboard), [Fervent Protector](https://spiritmod.wiki.gg/wiki/Fervent_Protector), [Gilded Scarab](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Gilded_Scarab) (S), [Leather Safeguard](https://spiritmod.wiki.gg/wiki/Leather_Safeguard), [Noxious Targe](https://spiritmod.wiki.gg/wiki/Noxious_Targe), [Vitality Stone](https://spiritmod.wiki.gg/wiki/Vitality_Stone)
+- **Todas, utilidad:** [Dustbound Ring](https://spiritmod.wiki.gg/wiki/Dustbound_Ring), [Fisheye Gem](https://spiritmod.wiki.gg/wiki/Fisheye_Gem), [Forsworn Pendant](https://spiritmod.wiki.gg/wiki/Forsworn_Pendant), [Luminous Lantern](https://spiritmod.wiki.gg/wiki/Luminous_Lantern), [Magnifying Glass](https://spiritmod.wiki.gg/wiki/Magnifying_Glass), [Metal Band](https://spiritmod.wiki.gg/wiki/Metal_Band), [Mimic Repellent](https://spiritmod.wiki.gg/wiki/Mimic_Repellent), [Winter Hat](https://spiritmod.wiki.gg/wiki/Winter_Hat)
+- **Melee, armas:** [Anime Sword](https://spiritmod.wiki.gg/wiki/Anime_Sword), [Sluggy Throw](https://spiritmod.wiki.gg/wiki/Sluggy_Throw), [Hollow Nail](https://spiritmod.wiki.gg/wiki/Hollow_Nail), [Accursed Blade](https://spiritmod.wiki.gg/wiki/Accursed_Blade), [Floran Cutter](https://spiritmod.wiki.gg/wiki/Floran_Cutter), [Clatter Javelin](https://spiritmod.wiki.gg/wiki/Clatter_Javelin), [Vine Chain](https://spiritmod.wiki.gg/wiki/Vine_Chain), [Briarheart Boomerang](https://spiritmod.wiki.gg/wiki/Briarheart_Boomerang), [Frigid Javelin](https://spiritmod.wiki.gg/wiki/Frigid_Javelin), [Bismite Pike](https://spiritmod.wiki.gg/wiki/Bismite_Pike), [Sanctified Stabber](https://spiritmod.wiki.gg/wiki/Sanctified_Stabber), [Clattering Mace](https://spiritmod.wiki.gg/wiki/Clattering_Mace), [Huskstalk Sword](https://spiritmod.wiki.gg/wiki/Huskstalk_Sword), [Bismite Cutter](https://spiritmod.wiki.gg/wiki/Bismite_Cutter), [Driftwood Sword](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Driftwood_Sword) (S), [Bamboo Halberd](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Bamboo_Halberd) (S), [Thorny Rod](https://spiritmod.wiki.gg/wiki/Thorny_Rod)
+- **Melee, clubs:** [Club Sandwich](https://spiritmod.wiki.gg/wiki/Club_Sandwich), [Floran Bludgeon](https://spiritmod.wiki.gg/wiki/Floran_Bludgeon)
+- **Melee, accesorios:** [Bangle of Strength](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Bangle_of_Strength) (S), [Floran Hunting Charm](https://spiritmod.wiki.gg/wiki/Floran_Hunting_Charm), [Frost Giant Belt](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Frost_Giant_Belt) (S), [Leather Fistwraps](https://spiritmod.wiki.gg/wiki/Leather_Fistwraps), [Wheezer Scale](https://spiritmod.wiki.gg/wiki/Wheezer_Scale)
+- **Ranged, armas:** [Bismite Grenade](https://spiritmod.wiki.gg/wiki/Bismite_Grenade), [Mime Bomb](https://spiritmod.wiki.gg/wiki/Mime_Bomb), [Liberty](https://spiritmod.wiki.gg/wiki/Liberty), [Bubble Mine](https://spiritmod.wiki.gg/wiki/Bubble_Mine), [Lightning Throw](https://spiritmod.wiki.gg/wiki/Lightning_Throw), [Flask of Gore](https://spiritmod.wiki.gg/wiki/Flask_of_Gore), [Cryolite Bomb](https://spiritmod.wiki.gg/wiki/Cryolite_Bomb), [Diamond Bow](https://spiritmod.wiki.gg/wiki/Diamond_Bow), [Basking Shark](https://spiritmod.wiki.gg/wiki/Basking_Shark), [Ruby Bow](https://spiritmod.wiki.gg/wiki/Ruby_Bow), [Emerald Bow](https://spiritmod.wiki.gg/wiki/Emerald_Bow), [Explosive Rum](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Explosive_Rum) (S), [Kunai](https://spiritmod.wiki.gg/wiki/Kunai), [Sapphire Bow](https://spiritmod.wiki.gg/wiki/Sapphire_Bow), [Floran Bow](https://spiritmod.wiki.gg/wiki/Floran_Bow), [Frigid Spine](https://spiritmod.wiki.gg/wiki/Frigid_Spine), [Topaz Bow](https://spiritmod.wiki.gg/wiki/Topaz_Bow), [Amethyst Bow](https://spiritmod.wiki.gg/wiki/Amethyst_Bow), [Bismite Bow](https://spiritmod.wiki.gg/wiki/Bismite_Bow), [Gastric Gusher](https://spiritmod.wiki.gg/wiki/Gastric_Gusher), [Huskstalk Bow](https://spiritmod.wiki.gg/wiki/Huskstalk_Bow)
+- **Ranged, munición:** [Warhead](https://spiritmod.wiki.gg/wiki/Warhead), [Accursed Arrow](https://spiritmod.wiki.gg/wiki/Accursed_Arrow), [Rubber Bullet](https://spiritmod.wiki.gg/wiki/Rubber_Bullet)
+- **Ranged, accesorios:** [Sleight of Hand](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Sleight_of_Hand) (S)
+- **Magic, armadura:** [Sunflower armor](https://spiritmod.wiki.gg/wiki/Sunflower_armor)
+- **Magic, armas:** [Crystal Windchimes](https://spiritmod.wiki.gg/wiki/Crystal_Windchimes), [Eel Tail](https://spiritmod.wiki.gg/wiki/Eel_Tail), [Staff of the Jade Dragon](https://spiritmod.wiki.gg/wiki/Staff_of_the_Jade_Dragon), [Screaming Tome](https://spiritmod.wiki.gg/wiki/Screaming_Tome), [Lightspire](https://spiritmod.wiki.gg/wiki/Lightspire), [Reef Wrath](https://spiritmod.wiki.gg/wiki/Reef_Wrath), [Floran Staff](https://spiritmod.wiki.gg/wiki/Floran_Staff), [Luminance Seacone](https://spiritmod.wiki.gg/wiki/Luminance_Seacone), [Shadowbreak Wand](https://spiritmod.wiki.gg/wiki/Shadowbreak_Wand), [Floran Spore Wand](https://spiritmod.wiki.gg/wiki/Floran_Spore_Wand), [Punching Bag](https://spiritmod.wiki.gg/wiki/Punching_Bag), [Pesterfly Cane](https://spiritmod.wiki.gg/wiki/Pesterfly_Cane), [Bismite Staff](https://spiritmod.wiki.gg/wiki/Bismite_Staff), [Thorn Devilfish](https://spiritmod.wiki.gg/wiki/Thorn_Devilfish), [Leafstrike Staff](https://spiritmod.wiki.gg/wiki/Leafstrike_Staff), [Cactus Staff](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Cactus_Staff) (S)
+- **Magic, accesorios:** [Tim's Scroll of Fumbling](https://spiritmod.wiki.gg/wiki/Tim's_Scroll_of_Fumbling)
+- **Summoner, armadura:** [Mime Mask](https://spiritmod.wiki.gg/wiki/Mime_Mask)
+- **Summoner, minions:** [Fungal Icthyoid](https://spiritmod.wiki.gg/wiki/Fungal_Icthyoid), [Crawlerock Staff](https://spiritmod.wiki.gg/wiki/Crawlerock_Staff), [Jellyfish Staff](https://spiritmod.wiki.gg/wiki/Jellyfish_Staff), [Rod of Dunes](https://spiritmod.wiki.gg/wiki/Rod_of_Dunes)
+- **Summoner, centinelas:** [Aching Heart](https://spiritmod.wiki.gg/wiki/Aching_Heart), [Old Cross](https://spiritmod.wiki.gg/wiki/Old_Cross), [Maneater Skull](https://spiritmod.wiki.gg/wiki/Maneater_Skull), [Bismite Crystal Staff](https://spiritmod.wiki.gg/wiki/Bismite_Crystal_Staff)
+- **Summoner, látigos:** [Pool Noodle](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Pool_Noodle) (S)
+- **Summoner, accesorios:** [Strikeshield](https://spiritmod.wiki.gg/wiki/Strikeshield)
+
+### 2. Tras los primeros jefes: antes del jefe del mal
+
+- **Jefes y minijefes:** [Glade Wraith](https://spiritmod.wiki.gg/wiki/Glade_Wraith), [Moon Jelly Wizard](https://spiritmod.wiki.gg/wiki/Moon_Jelly_Wizard)
+- **Todas, movilidad:** [Gravity Modulator](https://spiritmod.wiki.gg/wiki/Gravity_Modulator), [Heartbeat Cleats](https://spiritmod.wiki.gg/wiki/Heartbeat_Cleats), [High-Grav Boots](https://spiritmod.wiki.gg/wiki/High-Grav_Boots)
+- **Todas, combate:** [Four of a Kind](https://spiritmod.wiki.gg/wiki/Four_of_a_Kind), [Unstable Tesla Coil](https://spiritmod.wiki.gg/wiki/Unstable_Tesla_Coil)
+- **Todas, armadura:** [Bloodcourt's armor](https://spiritmod.wiki.gg/wiki/Bloodcourt's_armor), [Rogue armor](https://spiritmod.wiki.gg/wiki/Rogue_armor)
+- **Todas, armas:** [Cornucop-ion](https://spiritmod.wiki.gg/wiki/Cornucop-ion)
+- **Todas, defensa:** [Grisly Tongue](https://spiritmod.wiki.gg/wiki/Grisly_Tongue), [Interstellar Shield Core](https://spiritmod.wiki.gg/wiki/Interstellar_Shield_Core), [Sanguine Scutum](https://spiritmod.wiki.gg/wiki/Sanguine_Scutum), [Sanguine Ward](https://spiritmod.wiki.gg/wiki/Sanguine_Ward)
+- **Melee, armas:** [Coiled Blade](https://spiritmod.wiki.gg/wiki/Coiled_Blade), [Headsplitter](https://spiritmod.wiki.gg/wiki/Headsplitter), [Moonburst](https://spiritmod.wiki.gg/wiki/Moonburst), [Grasp](https://spiritmod.wiki.gg/wiki/Grasp), [Oak Heart](https://spiritmod.wiki.gg/wiki/Oak_Heart)
+- **Melee, accesorios:** [Toxic Tooth](https://spiritmod.wiki.gg/wiki/Toxic_Tooth)
+- **Melee, clubs:** [Nautilobber](https://spiritmod.wiki.gg/wiki/Nautilobber), [Brute Hammer](https://spiritmod.wiki.gg/wiki/Brute_Hammer)
+- **Ranged, armas:** [Moonshot](https://spiritmod.wiki.gg/wiki/Moonshot), [Freeman](https://spiritmod.wiki.gg/wiki/Freeman), [Star Spray](https://spiritmod.wiki.gg/wiki/Star_Spray), [Heartstrike](https://spiritmod.wiki.gg/wiki/Heartstrike), [Blaster](https://spiritmod.wiki.gg/wiki/Blaster), [Blaster (Exotic)](https://spiritmod.wiki.gg/wiki/Blaster), [Scattergun](https://spiritmod.wiki.gg/wiki/Scattergun), [Coil Pistol](https://spiritmod.wiki.gg/wiki/Coil_Pistol), [Belcher](https://spiritmod.wiki.gg/wiki/Belcher)
+- **Ranged, accesorios:** [Jinxbow](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Jinxbow) (S)
+- **Magic, armadura:** [Darkfeather Visage](https://spiritmod.wiki.gg/wiki/Darkfeather_Visage), [Jellynaut's Bubble](https://spiritmod.wiki.gg/wiki/Jellynaut's_Bubble)
+- **Magic, armas:** [Rosevine Staff](https://spiritmod.wiki.gg/wiki/Rosevine_Staff), [Tome of the Thousand Fangs](https://spiritmod.wiki.gg/wiki/Tome_of_the_Thousand_Fangs), [Breath of the Zephyr](https://spiritmod.wiki.gg/wiki/Breath_of_the_Zephyr), [Huskstalk Staff](https://spiritmod.wiki.gg/wiki/Huskstalk_Staff), [Valkyrie Spirit Spear](https://spiritmod.wiki.gg/wiki/Valkyrie_Spirit_Spear), [Vile Wand](https://spiritmod.wiki.gg/wiki/Vile_Wand), [Bloodletter](https://spiritmod.wiki.gg/wiki/Bloodletter), [Arc Lash](https://spiritmod.wiki.gg/wiki/Arc_Lash)
+- **Magic, accesorios:** [Eye of the Sorcerer](https://spiritmod.wiki.gg/wiki/Eye_of_the_Sorcerer)
+- **Summoner, armadura:** [Darkfeather Visage](https://spiritmod.wiki.gg/wiki/Darkfeather_Visage)
+- **Summoner, minions:** [Lunazoa Staff](https://spiritmod.wiki.gg/wiki/Lunazoa_Staff), [Orbiter Staff](https://spiritmod.wiki.gg/wiki/Orbiter_Staff)
+- **Summoner, centinelas:** [Coiled Rod](https://spiritmod.wiki.gg/wiki/Coiled_Rod), [Two-Faced Mask](https://spiritmod.wiki.gg/wiki/Two-Faced_Mask), [Gate Staff](https://spiritmod.wiki.gg/wiki/Gate_Staff)
+- **Summoner, látigos:** [Arcbolter](https://spiritmod.wiki.gg/wiki/Arcbolter)
+- **Summoner, armas:** [Sacrificial Dagger](https://spiritmod.wiki.gg/wiki/Sacrificial_Dagger)
+- **Summoner, accesorios:** [Cloak of Healing](https://spiritmod.wiki.gg/wiki/Cloak_of_Healing), [Moonlight Sack](https://spiritmod.wiki.gg/wiki/Moonlight_Sack)
+
+### 3. Post jefe del mal: antes de Skeletron
+
+- **Jefes y minijefes:** [Beholder](https://spiritmod.wiki.gg/wiki/Beholder), [Snaptrapper](https://spiritmod.wiki.gg/wiki/Snaptrapper), [Vinewrath Bane](https://spiritmod.wiki.gg/wiki/Vinewrath_Bane), [Mechromancer](https://spiritmod.wiki.gg/wiki/Mechromancer), [Ancient Avian](https://spiritmod.wiki.gg/wiki/Ancient_Avian)
+- **Todas, combate:** [Briar Blossom](https://spiritmod.wiki.gg/wiki/Briar_Blossom), [Slag Medallion](https://spiritmod.wiki.gg/wiki/Slag_Medallion)
+- **Todas, armadura:** [Gilded armor](https://spiritmod.wiki.gg/wiki/Gilded_armor)
+- **Melee, armas:** [Slag Breaker](https://spiritmod.wiki.gg/wiki/Slag_Breaker), [Tiki Javelin](https://spiritmod.wiki.gg/wiki/Tiki_Javelin), [Talon Blade](https://spiritmod.wiki.gg/wiki/Talon_Blade), [Bloodthorn Blade](https://spiritmod.wiki.gg/wiki/Bloodthorn_Blade), [Sweet Throw](https://spiritmod.wiki.gg/wiki/Sweet_Throw), [Unstable Star](https://spiritmod.wiki.gg/wiki/Unstable_Star), [Gilded Bident](https://spiritmod.wiki.gg/wiki/Gilded_Bident), [Talonginus](https://spiritmod.wiki.gg/wiki/Talonginus), [Brine Barrage](https://spiritmod.wiki.gg/wiki/Brine_Barrage), [Fireball](https://spiritmod.wiki.gg/wiki/Fireball)
+- **Melee, accesorios:** [Frigid Wraps](https://spiritmod.wiki.gg/wiki/Frigid_Wraps)
+- **Melee, clubs:** [Sporebreaker](https://spiritmod.wiki.gg/wiki/Sporebreaker)
+- **Ranged, armadura:** [Apostle's armor](https://spiritmod.wiki.gg/wiki/Apostle's_armor)
+- **Ranged, armas:** [Iron Bomber](https://spiritmod.wiki.gg/wiki/Iron_Bomber), [Unstable Boltcaster](https://spiritmod.wiki.gg/wiki/Unstable_Boltcaster), [Soaring Scapula](https://spiritmod.wiki.gg/wiki/Soaring_Scapula), [Coconut Gun](https://spiritmod.wiki.gg/wiki/Coconut_Gun), [Thornshot](https://spiritmod.wiki.gg/wiki/Thornshot), [Bow of Ornaments](https://spiritmod.wiki.gg/wiki/Bow_of_Ornaments), [Creeping Shuriken](https://spiritmod.wiki.gg/wiki/Creeping_Shuriken), [Putrid Splitter](https://spiritmod.wiki.gg/wiki/Putrid_Splitter), [Magmaspewer](https://spiritmod.wiki.gg/wiki/Magmaspewer), [Gatling Guppy](https://spiritmod.wiki.gg/wiki/Gatling_Guppy)
+- **Ranged, munición:** [Ripper Slug](https://spiritmod.wiki.gg/wiki/Ripper_Slug)
+- **Ranged, accesorios:** [Sharpshooter's Glove](https://spiritmod.wiki.gg/wiki/Sharpshooter's_Glove)
+- **Magic, armadura:** [Stream Surfer armor](https://spiritmod.wiki.gg/wiki/Stream_Surfer_armor), [Apostle's armor](https://spiritmod.wiki.gg/wiki/Apostle's_armor)
+- **Magic, armas:** [Bubble Blaster](https://spiritmod.wiki.gg/wiki/Bubble_Blaster), [Gilded Tome](https://spiritmod.wiki.gg/wiki/Gilded_Tome), [Whirltide](https://spiritmod.wiki.gg/wiki/Whirltide), [Tome of R'lyeh](https://spiritmod.wiki.gg/wiki/Tome_of_R'lyeh), [Flarespark Staff](https://spiritmod.wiki.gg/wiki/Flarespark_Staff), [Unstable Conduit](https://spiritmod.wiki.gg/wiki/Unstable_Conduit), [Slag Breath](https://spiritmod.wiki.gg/wiki/Slag_Breath), [Talon's Fury](https://spiritmod.wiki.gg/wiki/Talon's_Fury), [Bloodpetal Wand](https://spiritmod.wiki.gg/wiki/Bloodpetal_Wand), [Eye of the Beholder](https://spiritmod.wiki.gg/wiki/Eye_of_the_Beholder), [Shankya](https://spiritmod.wiki.gg/wiki/Shankya), [Photosynthestrike](https://spiritmod.wiki.gg/wiki/Photosynthestrike), [Staff of Ornaments](https://spiritmod.wiki.gg/wiki/Staff_of_Ornaments)
+- **Magic, accesorios:** [Mana Shield](https://spiritmod.wiki.gg/wiki/Mana_Shield)
+- **Summoner, armadura:** [Slag Tyrant's armor](https://spiritmod.wiki.gg/wiki/Slag_Tyrant's_armor)
+- **Summoner, minions:** [Mango Jelly Staff](https://spiritmod.wiki.gg/wiki/Mango_Jelly_Staff), [Slagtern Staff](https://spiritmod.wiki.gg/wiki/Slagtern_Staff), [Snapspore Wand](https://spiritmod.wiki.gg/wiki/Snapspore_Wand), [Skeletalon Staff](https://spiritmod.wiki.gg/wiki/Skeletalon_Staff)
+
+### 4. Post Skeletron: antes de Wall of Flesh
+
+- **Jefes y minijefes:** [Starplate Voyager](https://spiritmod.wiki.gg/wiki/Starplate_Voyager)
+- **Todas, combate:** [Cimmerian Scepter](https://spiritmod.wiki.gg/wiki/Cimmerian_Scepter), [Tome of Forbidden Knowledge](https://spiritmod.wiki.gg/wiki/Tome_of_Forbidden_Knowledge), [Wintry Charm](https://spiritmod.wiki.gg/wiki/Wintry_Charm)
+- **Todas, defensa:** [Eye of the Illusionist](https://spiritmod.wiki.gg/wiki/Eye_of_the_Illusionist)
+- **Melee, armadura:** [Cryolite armor](https://spiritmod.wiki.gg/wiki/Cryolite_armor)
+- **Melee, armas:** [Livewire](https://spiritmod.wiki.gg/wiki/Livewire), [Rimehowl](https://spiritmod.wiki.gg/wiki/Rimehowl), [Starblade](https://spiritmod.wiki.gg/wiki/Starblade)
+- **Melee, clubs:** [Bone Club](https://spiritmod.wiki.gg/wiki/Bone_Club)
+- **Ranged, armadura:** [Astralite armor](https://spiritmod.wiki.gg/wiki/Astralite_armor)
+- **Ranged, armas:** [Winter's Wake](https://spiritmod.wiki.gg/wiki/Winter's_Wake), [Orion's Quickdraw](https://spiritmod.wiki.gg/wiki/Orion's_Quickdraw), [Starcharger](https://spiritmod.wiki.gg/wiki/Starcharger), [Plague Vial](https://spiritmod.wiki.gg/wiki/Plague_Vial), [Duskfeather Dagger](https://spiritmod.wiki.gg/wiki/Duskfeather_Dagger), [Shadeblaster](https://spiritmod.wiki.gg/wiki/Shadeblaster), [Bone Cutter](https://spiritmod.wiki.gg/wiki/Bone_Cutter), [Harvester](https://spiritmod.wiki.gg/wiki/Harvester)
+- **Magic, armas:** [Vessel Drainer](https://spiritmod.wiki.gg/wiki/Vessel_Drainer), [Horizon's Edge](https://spiritmod.wiki.gg/wiki/Horizon's_Edge), [Nova's Spark](https://spiritmod.wiki.gg/wiki/Nova's_Spark), [Cryo Staff](https://spiritmod.wiki.gg/wiki/Cryo_Staff), [Hundred-Crack Fist](https://spiritmod.wiki.gg/wiki/Hundred-Crack_Fist), [Astral Convergence](https://spiritmod.wiki.gg/wiki/Astral_Convergence), [Skullspray Staff](https://spiritmod.wiki.gg/wiki/Skullspray_Staff)
+- **Magic, accesorios:** [Fiery Maw](https://spiritmod.wiki.gg/wiki/Fiery_Maw)
+- **Summoner, minions:** [Drone Controller](https://spiritmod.wiki.gg/wiki/Drone_Controller), [Quackling Staff](https://spiritmod.wiki.gg/wiki/Quackling_Staff)
+
+### 5. Early Hardmode: antes de los jefes mecánicos
+
+- **Jefes y minijefes:** [Snow Monger](https://spiritmod.wiki.gg/wiki/Snow_Monger), [Infernon](https://spiritmod.wiki.gg/wiki/Infernon)
+- **Todas, movilidad:** [Matriarch Wings](https://spiritmod.wiki.gg/wiki/Matriarch_Wings), [Opal Frog](https://spiritmod.wiki.gg/wiki/Opal_Frog)
+- **Todas, combate:** [Spellsword's Crest](https://spiritmod.wiki.gg/wiki/Spellsword's_Crest), [Chaos Crystal](https://spiritmod.wiki.gg/wiki/Chaos_Crystal), [Electric Guitar](https://spiritmod.wiki.gg/wiki/Electric_Guitar), [Eleutherios](https://spiritmod.wiki.gg/wiki/Eleutherios), [Infernal Pact](https://spiritmod.wiki.gg/wiki/Infernal_Pact), [Shadow-Singed Fang](https://spiritmod.wiki.gg/wiki/Shadow-Singed_Fang), [Ukulele](https://spiritmod.wiki.gg/wiki/Ukulele)
+- **Todas, defensa:** [Gilded Shield](https://spiritmod.wiki.gg/wiki/Gilded_Shield), [Golden Apple](https://spiritmod.wiki.gg/wiki/Golden_Apple), [Medusa Shield](https://spiritmod.wiki.gg/wiki/Medusa_Shield), [Winter's Bauble](https://spiritmod.wiki.gg/wiki/Winter's_Bauble)
+- **Melee, armadura:** [Seraph's armor](https://spiritmod.wiki.gg/wiki/Seraph's_armor)
+- **Melee, armas:** [Possessed Hammer](https://spiritmod.wiki.gg/wiki/Possessed_Hammer), [Cursebreaker](https://spiritmod.wiki.gg/wiki/Cursebreaker), [First Mate](https://spiritmod.wiki.gg/wiki/First_Mate), [Technobrand](https://spiritmod.wiki.gg/wiki/Technobrand), [Blizzard's Edge](https://spiritmod.wiki.gg/wiki/Blizzard's_Edge), [Sovereign Talon](https://spiritmod.wiki.gg/wiki/Sovereign_Talon), [Seraph's Strike](https://spiritmod.wiki.gg/wiki/Seraph's_Strike), [Blades of Chaos](https://spiritmod.wiki.gg/wiki/Blades_of_Chaos), [Taoyo](https://spiritmod.wiki.gg/wiki/Taoyo), [Char Fury](https://spiritmod.wiki.gg/wiki/Char_Fury), [Eye of the Inferno](https://spiritmod.wiki.gg/wiki/Eye_of_the_Inferno), [Infernal Javelin](https://spiritmod.wiki.gg/wiki/Infernal_Javelin)
+- **Melee, accesorios:** [Cursed Pendant](https://spiritmod.wiki.gg/wiki/Cursed_Pendant), [Ichor Pendant](https://spiritmod.wiki.gg/wiki/Ichor_Pendant)
+- **Ranged, armas:** [Starfleet](https://spiritmod.wiki.gg/wiki/Starfleet), [G-TEK Grenade](https://spiritmod.wiki.gg/wiki/G-TEK_Grenade), [Vector .109](https://spiritmod.wiki.gg/wiki/Vector_.109), [The Seven Sins](https://spiritmod.wiki.gg/wiki/The_Seven_Sins), [Iokheira](https://spiritmod.wiki.gg/wiki/Iokheira), [Starflux](https://spiritmod.wiki.gg/wiki/Starflux), [Carrion](https://spiritmod.wiki.gg/wiki/Carrion), [Lady Luck](https://spiritmod.wiki.gg/wiki/Lady_Luck), [Seraph's Storm](https://spiritmod.wiki.gg/wiki/Seraph's_Storm), [Chillrend](https://spiritmod.wiki.gg/wiki/Chillrend), [Captain's Regards](https://spiritmod.wiki.gg/wiki/Captain's_Regards)
+- **Ranged, munición:** [Faerie Star](https://spiritmod.wiki.gg/wiki/Faerie_Star)
+- **Magic, armadura:** [Seraph's armor](https://spiritmod.wiki.gg/wiki/Seraph's_armor), [Mad Hat](https://spiritmod.wiki.gg/wiki/Mad_Hat)
+- **Magic, armas:** [Focus M-II](https://spiritmod.wiki.gg/wiki/Focus_M-II), [Mark of Zeus](https://spiritmod.wiki.gg/wiki/Mark_of_Zeus), [Graveyard](https://spiritmod.wiki.gg/wiki/Graveyard_%28weapon%29), [Seal of Torment](https://spiritmod.wiki.gg/wiki/Seal_of_Torment), [Adamantite Staff](https://spiritmod.wiki.gg/wiki/Adamantite_Staff), [Titanium Staff](https://spiritmod.wiki.gg/wiki/Titanium_Staff), [Magic Deck](https://spiritmod.wiki.gg/wiki/Magic_Deck), [Shiver Wind](https://spiritmod.wiki.gg/wiki/Shiver_Wind), [Seraph's Light](https://spiritmod.wiki.gg/wiki/Seraph's_Light), [Palladium Staff](https://spiritmod.wiki.gg/wiki/Palladium_Staff), [Cobalt Staff](https://spiritmod.wiki.gg/wiki/Cobalt_Staff), [Khamsin](https://spiritmod.wiki.gg/wiki/Khamsin), [Mythril Staff](https://spiritmod.wiki.gg/wiki/Mythril_Staff), [Orichalcum Staff](https://spiritmod.wiki.gg/wiki/Orichalcum_Staff), [Pieces of Eight](https://spiritmod.wiki.gg/wiki/Pieces_of_Eight), [Tome of the Great Scavenger](https://spiritmod.wiki.gg/wiki/Tome_of_the_Great_Scavenger)
+- **Magic, accesorios:** [Angelic Sigil](https://spiritmod.wiki.gg/wiki/Angelic_Sigil), [Rune Wizard's Scroll](https://spiritmod.wiki.gg/wiki/Rune_Wizard's_Scroll)
+- **Summoner, armadura:** [Pain Monger's armor](https://spiritmod.wiki.gg/wiki/Pain_Monger's_armor)
+- **Summoner, minions:** [Glumshroom Staff](https://spiritmod.wiki.gg/wiki/Glumshroom_Staff), [Cloak of the Desert King](https://spiritmod.wiki.gg/wiki/Cloak_of_the_Desert_King), [Pigron Staff](https://spiritmod.wiki.gg/wiki/Pigron_Staff)
+- **Summoner, armas:** [Sanguine Flayer](https://spiritmod.wiki.gg/wiki/Sanguine_Flayer)
+
+### 6. Post mecánicos: antes de Plantera
+
+- **Jefes y minijefes:** [Dusking](https://spiritmod.wiki.gg/wiki/Dusking)
+- **Todas, movilidad:** [Nether Wings](https://spiritmod.wiki.gg/wiki/Nether_Wings), [Spirit Wings](https://spiritmod.wiki.gg/wiki/Spirit_Wings)
+- **Todas, combate:** [Stone of Spirits Past](https://spiritmod.wiki.gg/wiki/Stone_of_Spirits_Past)
+- **Melee, armadura:** [Spirit armor](https://spiritmod.wiki.gg/wiki/Spirit_armor)
+- **Melee, armas:** [Eternal Sword](https://spiritmod.wiki.gg/wiki/Eternal_Sword), [Shell Hammer](https://spiritmod.wiki.gg/wiki/Shell_Hammer), [Spirit Spear](https://spiritmod.wiki.gg/wiki/Spirit_Spear), [Vorpal Sword](https://spiritmod.wiki.gg/wiki/Vorpal_Sword), [Spirit Boomerang](https://spiritmod.wiki.gg/wiki/Spirit_Boomerang), [Blade of the You-Kai](https://spiritmod.wiki.gg/wiki/Blade_of_the_You-Kai), [The Probe](https://spiritmod.wiki.gg/wiki/The_Probe), [Flameberge Sword](https://spiritmod.wiki.gg/wiki/Flameberge_Sword), [Shadowflame Sword](https://spiritmod.wiki.gg/wiki/Shadowflame_Sword), [Spirit Saber](https://spiritmod.wiki.gg/wiki/Spirit_Saber), [Dusk Lance](https://spiritmod.wiki.gg/wiki/Dusk_Lance)
+- **Ranged, armadura:** [Dusk armor](https://spiritmod.wiki.gg/wiki/Dusk_armor)
+- **Ranged, armas:** [Sharkbones](https://spiritmod.wiki.gg/wiki/Sharkbones), [Partystarter](https://spiritmod.wiki.gg/wiki/Partystarter), [Gravehunter](https://spiritmod.wiki.gg/wiki/Gravehunter), [Revenant](https://spiritmod.wiki.gg/wiki/Revenant), [Star Cutter](https://spiritmod.wiki.gg/wiki/Star_Cutter), [Ghost Jelly Bomb](https://spiritmod.wiki.gg/wiki/Ghost_Jelly_Bomb), [Shadowmoor](https://spiritmod.wiki.gg/wiki/Shadowmoor), [Maelstrom](https://spiritmod.wiki.gg/wiki/Maelstrom), [Spirit Burst](https://spiritmod.wiki.gg/wiki/Spirit_Burst)
+- **Ranged, accesorios:** [Dusk Pendant](https://spiritmod.wiki.gg/wiki/Dusk_Pendant)
+- **Magic, armadura:** [Dusk armor](https://spiritmod.wiki.gg/wiki/Dusk_armor), [Runic armor](https://spiritmod.wiki.gg/wiki/Runic_armor)
+- **Magic, armas:** [True Hallowed Staff](https://spiritmod.wiki.gg/wiki/True_Hallowed_Staff), [True Vessel Drainer](https://spiritmod.wiki.gg/wiki/True_Vessel_Drainer), [Hallowed Staff](https://spiritmod.wiki.gg/wiki/Hallowed_Staff), [Spirit Wand](https://spiritmod.wiki.gg/wiki/Spirit_Wand), [Spiritflame Staff](https://spiritmod.wiki.gg/wiki/Spiritflame_Staff), [Umbra Staff](https://spiritmod.wiki.gg/wiki/Umbra_Staff), [Spirit Rune](https://spiritmod.wiki.gg/wiki/Spirit_Rune), [Soul Weaver](https://spiritmod.wiki.gg/wiki/Soul_Weaver), [Polymorph Gun](https://spiritmod.wiki.gg/wiki/Polymorph_Gun), [Phantom Arc](https://spiritmod.wiki.gg/wiki/Phantom_Arc)
+- **Magic, accesorios:** [Dusk Pendant](https://spiritmod.wiki.gg/wiki/Dusk_Pendant), [Seraphim Bulwark](https://spiritmod.wiki.gg/wiki/Seraphim_Bulwark)
+- **Summoner, minions:** [Soul Dagger](https://spiritmod.wiki.gg/wiki/Soul_Dagger)
+- **Summoner, centinelas:** [Eternal Ashes](https://spiritmod.wiki.gg/wiki/Eternal_Ashes), [Shadow Sphere](https://spiritmod.wiki.gg/wiki/Shadow_Sphere)
+
+### 7. Post Plantera: antes de Golem
+
+- **Todas, movilidad:** [Bladewings](https://spiritmod.wiki.gg/wiki/Bladewings)
+- **Todas, combate:** [Spectre Ring](https://spiritmod.wiki.gg/wiki/Spectre_Ring)
+- **Melee, armas:** [Jade Daos](https://spiritmod.wiki.gg/wiki/Jade_Daos), [Blade of the Dragon](https://spiritmod.wiki.gg/wiki/Blade_of_the_Dragon), [Terravolt](https://spiritmod.wiki.gg/wiki/Terravolt), [Fearsome Fork](https://spiritmod.wiki.gg/wiki/Fearsome_Fork), [Spooky Scythe](https://spiritmod.wiki.gg/wiki/Spooky_Scythe)
+- **Ranged, armas:** [Swordsplosion](https://spiritmod.wiki.gg/wiki/Swordsplosion), [Hero's Bow](https://spiritmod.wiki.gg/wiki/Hero's_Bow), [Spectre Knife](https://spiritmod.wiki.gg/wiki/Spectre_Knife), [Bat Blaster](https://spiritmod.wiki.gg/wiki/Bat_Blaster), [Morningtide](https://spiritmod.wiki.gg/wiki/Morningtide), [Nightbane](https://spiritmod.wiki.gg/wiki/Nightbane), [Terravolver](https://spiritmod.wiki.gg/wiki/Terravolver), [True Harvester](https://spiritmod.wiki.gg/wiki/True_Harvester), [Holy Hellstorm](https://spiritmod.wiki.gg/wiki/Holy_Hellstorm)
+- **Ranged, munición:** [Spectre Bullet](https://spiritmod.wiki.gg/wiki/Spectre_Bullet)
+- **Magic, armas:** [Terra Scepter](https://spiritmod.wiki.gg/wiki/Terra_Scepter), [True Horizon's Edge](https://spiritmod.wiki.gg/wiki/True_Horizon's_Edge), [Darkstar Lantern](https://spiritmod.wiki.gg/wiki/Darkstar_Lantern), [Haunting Claw](https://spiritmod.wiki.gg/wiki/Haunting_Claw)
+- **Summoner, minions:** [Lihzahrd Wand](https://spiritmod.wiki.gg/wiki/Lihzahrd_Wand)
+
+### 8. Post Golem: antes de Lunatic Cultist
+
+- **Jefes y minijefes:** [Atlas](https://spiritmod.wiki.gg/wiki/Atlas)
+- **Todas, defensa:** [Atlas Eye](https://spiritmod.wiki.gg/wiki/Atlas_Eye), [Titanbound Bulwark](https://spiritmod.wiki.gg/wiki/Titanbound_Bulwark)
+- **Melee, armadura:** [Primalstone armor](https://spiritmod.wiki.gg/wiki/Primalstone_armor)
+- **Melee, armas:** [Terrestrial Ultimatum](https://spiritmod.wiki.gg/wiki/Terrestrial_Ultimatum), [Typhoon](https://spiritmod.wiki.gg/wiki/Typhoon), [The Mountain](https://spiritmod.wiki.gg/wiki/The_Mountain)
+- **Ranged, armas:** [Earthshatter](https://spiritmod.wiki.gg/wiki/Earthshatter)
+- **Ranged, munición:** [Beetle Arrow](https://spiritmod.wiki.gg/wiki/Beetle_Arrow)
+- **Magic, armadura:** [Primalstone armor](https://spiritmod.wiki.gg/wiki/Primalstone_armor)
+- **Magic, armas:** [Quake Fist](https://spiritmod.wiki.gg/wiki/Quake_Fist)
+- **Summoner, centinelas:** [Cragbound Staff](https://spiritmod.wiki.gg/wiki/Cragbound_Staff), [Engineering Rod](https://spiritmod.wiki.gg/wiki/Engineering_Rod)
+
+### 9. Pilares lunares: antes de Moon Lord
+
+- **Melee, armas:** [Helios](https://spiritmod.wiki.gg/wiki/Helios), [Soul Star](https://spiritmod.wiki.gg/wiki/Soul_Star), [Ancient](https://spiritmod.wiki.gg/wiki/Ancient)
+- **Ranged, armas:** [Tesla Cannon](https://spiritmod.wiki.gg/wiki/Tesla_Cannon)
+- **Magic, armas:** [Void Quill](https://spiritmod.wiki.gg/wiki/Void_Quill)
+- **Magic, accesorios:** [Elderweave Scarf](https://spiritmod.wiki.gg/wiki/Elderweave_Scarf)
+- **Summoner, centinelas:** [Starlight Staff](https://spiritmod.wiki.gg/wiki/Starlight_Staff)
+
+### Pociones, comida y buffs
+
+- **Todas, pociones y buffs:** [Durian](https://spiritmod.wiki.gg/wiki/Durian), [Guava](https://spiritmod.wiki.gg/wiki/Guava), [Enchanted Apple](https://spiritmod.wiki.gg/wiki/Enchanted_Apple), [Enchanted Star Fruit](https://spiritmod.wiki.gg/wiki/Enchanted_Star_Fruit), [Glowpear](https://spiritmod.wiki.gg/wiki/Glowpear), [Lumin Berry](https://spiritmod.wiki.gg/wiki/Lumin_Berry), [Raw Fish](https://spiritmod.wiki.gg/wiki/Raw_Fish), [Acorn Cake](https://spiritmod.wiki.gg/wiki/Acorn_Cake), [Baguette](https://spiritmod.wiki.gg/wiki/Baguette), [Caesar Salad](https://spiritmod.wiki.gg/wiki/Caesar_Salad), [Fish Fingers](https://spiritmod.wiki.gg/wiki/Fish_Fingers), [Ghost Pepper](https://spiritmod.wiki.gg/wiki/Ghost_Pepper), [Meatballs](https://spiritmod.wiki.gg/wiki/Meatballs), [Nigiri](https://spiritmod.wiki.gg/wiki/Nigiri), [Pop Rocks](https://spiritmod.wiki.gg/wiki/Pop_Rocks), [Popsicle](https://spiritmod.wiki.gg/wiki/Popsicle), [Ramen](https://spiritmod.wiki.gg/wiki/Ramen), [Rock Candy](https://spiritmod.wiki.gg/wiki/Rock_Candy), [Tofu Satay](https://spiritmod.wiki.gg/wiki/Tofu_Satay), [Olive Branch](https://spiritmod.wiki.gg/wiki/Olive_Branch), [Toxin Potion](https://spiritmod.wiki.gg/wiki/Toxin_Potion), [Mirror Coat](https://spiritmod.wiki.gg/wiki/Mirror_Coat), [Moon Jelly](https://spiritmod.wiki.gg/wiki/Moon_Jelly), [Sporecoid Potion](https://spiritmod.wiki.gg/wiki/Sporecoid_Potion), [Jump Potion](https://spiritmod.wiki.gg/wiki/Jump_Potion), [Soulguard Potion](https://spiritmod.wiki.gg/wiki/Soulguard_Potion), [Spirit Potion](https://spiritmod.wiki.gg/wiki/Spirit_Potion), [Steadfast Potion](https://spiritmod.wiki.gg/wiki/Steadfast_Potion), [Caramel Apple](https://spiritmod.wiki.gg/wiki/Caramel_Apple), [Jack-o-Gourd](https://spiritmod.wiki.gg/wiki/Jack-o-Gourd), [Birdhouse Gourd](https://spiritmod.wiki.gg/wiki/Birdhouse_Gourd), [Candy](https://spiritmod.wiki.gg/wiki/Candy), [Chocolate Bar](https://spiritmod.wiki.gg/wiki/Chocolate_Bar), [Health Candy](https://spiritmod.wiki.gg/wiki/Health_Candy), [Lollipop](https://spiritmod.wiki.gg/wiki/Lollipop), [Mana Candy](https://spiritmod.wiki.gg/wiki/Mana_Candy), [Mystery Candy](https://spiritmod.wiki.gg/wiki/Mystery_Candy), [Taffy](https://spiritmod.wiki.gg/wiki/Taffy), [Fish n' Chips](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Fish_n'_Chips) (S), [Honey-Glazed Fillet](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Honey-Glazed_Fillet) (S), [Steamed Mussels](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Steamed_Mussels) (S), [Carrot Cake](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Carrot_Cake) (S), [Golden Caviar](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Golden_Caviar) (S), [Hummus](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Hummus) (S), [Sushi](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Sushi) (S), [Zephyr Potion](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Zephyr_Potion) (S), [Soaring Potion](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Soaring_Potion) (S), [Koi Totem](https://spiritmod.wiki.gg/wiki/Spirit_Reforged/Koi_Totem) (S)
+- **Ranged, pociones y buffs:** [Starburn Potion](https://spiritmod.wiki.gg/wiki/Starburn_Potion)
+- **Magic, pociones y buffs:** [Crystallized Salmon](https://spiritmod.wiki.gg/wiki/Crystallized_Salmon), [Runescribe Potion](https://spiritmod.wiki.gg/wiki/Runescribe_Potion)
+
 ## Fuentes
 
-- Ítems, recetas y drops de Fargo's Souls y Spirit Reforged: leídos de los `.tmod` 2026.10 instalados en tu PC.
+- Ítems, recetas y drops de Fargo's Souls, Spirit Reforged y Spirit Classic: leídos de los `.tmod` 2026.10 instalados en tu PC.
 - Accesorios y encantamientos por etapa: basados en el *Advisor* interno de Fargo's Souls.
 - Armas y armaduras vanilla por etapa: selección propia. Los nombres están comprobados contra tu tModLoader (Terraria 1.4.4.9).
 - Wikis: [Terraria](https://terraria.wiki.gg) · [Fargo's Mods](https://fargosmods.wiki.gg) · [Spirit](https://spiritmod.wiki.gg/wiki/Spirit_Reforged)
